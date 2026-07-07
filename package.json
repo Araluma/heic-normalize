@@ -1,0 +1,54 @@
+{
+  "name": "heic-normalize",
+  "version": "1.0.0",
+  "description": "Accept iPhone HEIC/HEIF photos in any web upload: normalize them to JPEG/PNG at the input boundary — native Safari decode when available, lazy WASM fallback elsewhere.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "heic",
+    "heif",
+    "iphone",
+    "ios",
+    "image",
+    "upload",
+    "convert",
+    "jpeg",
+    "png",
+    "file-input",
+    "wasm",
+    "browser"
+  ],
+  "author": "Araluma <dev@araluma.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Araluma/heic-normalize.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Araluma/heic-normalize/issues"
+  },
+  "homepage": "https://github.com/Araluma/heic-normalize#readme",
+  "sideEffects": false,
+  "dependencies": {
+    "heic-to": "^1.5.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}
