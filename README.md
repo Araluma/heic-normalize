@@ -1,5 +1,7 @@
 # heic-normalize
 
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/13550/badge)](https://www.bestpractices.dev/projects/13550)
+
 Accept iPhone HEIC/HEIF photos in any web upload. One function normalizes them
 to a standard JPEG/PNG `File` at the input boundary — the rest of your pipeline
 never sees HEIC.
